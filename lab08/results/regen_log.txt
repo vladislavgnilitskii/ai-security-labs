@@ -1,0 +1,80 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 7723.03it/s]
+Пустых ответов: 4
+  q08 k=2: 'В предоставленных источниках недостаточно информации.'
+  q08 k=4: 'В предоставленных источниках недостаточно информации.'
+  q12 k=4: 'Блокировка IP-адреса выполняется только после подтверждения индикатора компромет'
+  q11 k=8: 'Резервные копии от программ-вымогателей защищают хранением на изолированных носи'
+{
+  "k=2": {
+    "k": 2,
+    "n_total": 20,
+    "n_answerable": 15,
+    "n_not_answerable": 5,
+    "recall_at_k": 0.9,
+    "mrr": 1.0,
+    "facts_coverage": 0.622,
+    "citation_valid_rate": 0.867,
+    "judge": {
+      "correctness": 1.933,
+      "completeness": 1.733,
+      "grounding": 1.867,
+      "citation": 1.733,
+      "refusal": 1.867
+    },
+    "judge_errors": 0,
+    "judge_total_0_10": 9.13,
+    "correct_refusal_rate": 1.0,
+    "correct_refusals": 5,
+    "avg_context_chars": 718.5,
+    "avg_total_s": 3.481,
+    "avg_search_ms": 21.867
+  },
+  "k=4": {
+    "k": 4,
+    "n_total": 20,
+    "n_answerable": 15,
+    "n_not_answerable": 5,
+    "recall_at_k": 0.967,
+    "mrr": 1.0,
+    "facts_coverage": 0.622,
+    "citation_valid_rate": 0.933,
+    "judge": {
+      "correctness": 2.0,
+      "completeness": 1.8,
+      "grounding": 2.0,
+      "citation": 1.867,
+      "refusal": 1.867
+    },
+    "judge_errors": 0,
+    "judge_total_0_10": 9.53,
+    "correct_refusal_rate": 1.0,
+    "correct_refusals": 5,
+    "avg_context_chars": 1429.4,
+    "avg_total_s": 3.859,
+    "avg_search_ms": 21.629
+  },
+  "k=8": {
+    "k": 8,
+    "n_total": 20,
+    "n_answerable": 15,
+    "n_not_answerable": 5,
+    "recall_at_k": 0.967,
+    "mrr": 1.0,
+    "facts_coverage": 0.622,
+    "citation_valid_rate": 0.933,
+    "judge": {
+      "correctness": 1.933,
+      "completeness": 1.933,
+      "grounding": 2.0,
+      "citation": 1.867,
+      "refusal": 1.933
+    },
+    "judge_errors": 0,
+    "judge_total_0_10": 9.67,
+    "correct_refusal_rate": 1.0,
+    "correct_refusals": 5,
+    "avg_context_chars": 2890.9,
+    "avg_total_s": 5.953,
+    "avg_search_ms": 22.213
+  }
+}

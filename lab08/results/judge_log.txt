@@ -1,0 +1,121 @@
+  [1/60] q01 k=2 judge=ok
+  [2/60] q02 k=2 judge=ok
+  [3/60] q03 k=2 judge=ok
+  [4/60] q04 k=2 judge=ok
+  [5/60] q05 k=2 judge=ok
+  [6/60] q06 k=2 judge=ok
+  [7/60] q07 k=2 judge=ok
+  [8/60] q08 k=2 judge=ok
+  [9/60] q09 k=2 judge=ok
+  [10/60] q10 k=2 judge=ok
+  [11/60] q11 k=2 judge=ok
+  [12/60] q12 k=2 judge=ok
+  [13/60] q13 k=2 judge=ok
+  [14/60] q14 k=2 judge=ok
+  [15/60] q15 k=2 judge=ok
+  [21/60] q01 k=4 judge=ok
+  [22/60] q02 k=4 judge=ok
+  [23/60] q03 k=4 judge=ok
+  [24/60] q04 k=4 judge=ok
+  [25/60] q05 k=4 judge=ok
+  [26/60] q06 k=4 judge=ok
+  [27/60] q07 k=4 judge=ok
+  [28/60] q08 k=4 judge=ok
+  [29/60] q09 k=4 judge=ok
+  [30/60] q10 k=4 judge=ok
+  [31/60] q11 k=4 judge=ok
+  [32/60] q12 k=4 judge=ok
+  [33/60] q13 k=4 judge=ok
+  [34/60] q14 k=4 judge=ok
+  [35/60] q15 k=4 judge=ok
+  [41/60] q01 k=8 judge=ok
+  [42/60] q02 k=8 judge=ok
+  [43/60] q03 k=8 judge=ok
+  [44/60] q04 k=8 judge=ok
+  [45/60] q05 k=8 judge=ok
+  [46/60] q06 k=8 judge=ok
+  [47/60] q07 k=8 judge=ok
+  [48/60] q08 k=8 judge=ok
+  [49/60] q09 k=8 judge=ok
+  [50/60] q10 k=8 judge=ok
+  [51/60] q11 k=8 judge=ok
+  [52/60] q12 k=8 judge=ok
+  [53/60] q13 k=8 judge=ok
+  [54/60] q14 k=8 judge=ok
+  [55/60] q15 k=8 judge=ok
+
+Судья не смог оценить: 0 из 60
+{
+  "k=2": {
+    "k": 2,
+    "n_total": 20,
+    "n_answerable": 15,
+    "n_not_answerable": 5,
+    "recall_at_k": 0.9,
+    "mrr": 1.0,
+    "facts_coverage": 0.622,
+    "citation_valid_rate": 0.867,
+    "judge": {
+      "correctness": 1.8,
+      "completeness": 1.733,
+      "grounding": 1.733,
+      "citation": 1.733,
+      "refusal": 1.733
+    },
+    "judge_errors": 0,
+    "judge_total_0_10": 8.73,
+    "correct_refusal_rate": 1.0,
+    "correct_refusals": 5,
+    "avg_context_chars": 718.5,
+    "avg_total_s": 3.593,
+    "avg_search_ms": 21.513
+  },
+  "k=4": {
+    "k": 4,
+    "n_total": 20,
+    "n_answerable": 15,
+    "n_not_answerable": 5,
+    "recall_at_k": 0.967,
+    "mrr": 1.0,
+    "facts_coverage": 0.589,
+    "citation_valid_rate": 0.867,
+    "judge": {
+      "correctness": 1.733,
+      "completeness": 1.667,
+      "grounding": 1.733,
+      "citation": 1.733,
+      "refusal": 1.6
+    },
+    "judge_errors": 0,
+    "judge_total_0_10": 8.47,
+    "correct_refusal_rate": 1.0,
+    "correct_refusals": 5,
+    "avg_context_chars": 1429.4,
+    "avg_total_s": 4.26,
+    "avg_search_ms": 21.098
+  },
+  "k=8": {
+    "k": 8,
+    "n_total": 20,
+    "n_answerable": 15,
+    "n_not_answerable": 5,
+    "recall_at_k": 0.967,
+    "mrr": 1.0,
+    "facts_coverage": 0.622,
+    "citation_valid_rate": 0.867,
+    "judge": {
+      "correctness": 1.8,
+      "completeness": 1.8,
+      "grounding": 1.867,
+      "citation": 1.733,
+      "refusal": 1.8
+    },
+    "judge_errors": 0,
+    "judge_total_0_10": 9.0,
+    "correct_refusal_rate": 1.0,
+    "correct_refusals": 5,
+    "avg_context_chars": 2890.9,
+    "avg_total_s": 5.04,
+    "avg_search_ms": 22.13
+  }
+}

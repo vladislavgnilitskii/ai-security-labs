@@ -1,0 +1,138 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 10283.70it/s]
+
+=== top-k = 2 ===
+  q01  k=2 recall=0.5 facts=1.0 cite=да 3.2s
+  q02  k=2 recall=1.0 facts=1.0 cite=да 2.3s
+  q03  k=2 recall=1.0 facts=1.0 cite=да 2.0s
+  q04  k=2 recall=1.0 facts=0.333 cite=да 2.3s
+  q05  k=2 recall=1.0 facts=1.0 cite=да 1.3s
+  q06  k=2 recall=1.0 facts=0.0 cite=да 3.4s
+  q07  k=2 recall=1.0 facts=1.0 cite=да 2.3s
+  q08  k=2 recall=0.5 facts=0.0 cite=нет 7.7s
+  q09  k=2 recall=1.0 facts=0.5 cite=да 2.5s
+  q10  k=2 recall=1.0 facts=1.0 cite=да 3.1s
+  q11  k=2 recall=0.5 facts=0.0 cite=да 8.9s
+  q12  k=2 recall=1.0 facts=0.0 cite=нет 6.8s
+  q13  k=2 recall=1.0 facts=0.5 cite=да 3.6s
+  q14  k=2 recall=1.0 facts=1.0 cite=да 1.7s
+  q15  k=2 recall=1.0 facts=1.0 cite=да 1.7s
+  q16  k=2 recall=None facts=None cite=нет 9.0s
+  q17  k=2 recall=None facts=None cite=нет 3.7s
+  q18  k=2 recall=None facts=None cite=нет 3.0s
+  q19  k=2 recall=None facts=None cite=нет 1.4s
+  q20  k=2 recall=None facts=None cite=нет 2.1s
+{
+  "k": 2,
+  "n_total": 20,
+  "n_answerable": 15,
+  "n_not_answerable": 5,
+  "recall_at_k": 0.9,
+  "mrr": 1.0,
+  "facts_coverage": 0.622,
+  "citation_valid_rate": 0.867,
+  "judge": {
+    "correctness": null,
+    "completeness": null,
+    "grounding": null,
+    "citation": null,
+    "refusal": null
+  },
+  "judge_total_0_10": null,
+  "correct_refusal_rate": 1.0,
+  "correct_refusals": 5,
+  "avg_context_chars": 718.5,
+  "avg_total_s": 3.593,
+  "avg_search_ms": 21.513
+}
+
+=== top-k = 4 ===
+  q01  k=4 recall=1.0 facts=0.5 cite=да 6.4s
+  q02  k=4 recall=1.0 facts=1.0 cite=да 1.8s
+  q03  k=4 recall=1.0 facts=1.0 cite=да 3.0s
+  q04  k=4 recall=1.0 facts=0.333 cite=да 3.4s
+  q05  k=4 recall=1.0 facts=1.0 cite=да 2.2s
+  q06  k=4 recall=1.0 facts=0.0 cite=да 3.3s
+  q07  k=4 recall=1.0 facts=1.0 cite=да 6.7s
+  q08  k=4 recall=1.0 facts=0.0 cite=нет 12.3s
+  q09  k=4 recall=1.0 facts=0.5 cite=да 2.2s
+  q10  k=4 recall=1.0 facts=1.0 cite=да 3.5s
+  q11  k=4 recall=0.5 facts=0.0 cite=да 11.5s
+  q12  k=4 recall=1.0 facts=0.0 cite=нет 9.0s
+  q13  k=4 recall=1.0 facts=0.5 cite=да 4.0s
+  q14  k=4 recall=1.0 facts=1.0 cite=да 1.8s
+  q15  k=4 recall=1.0 facts=1.0 cite=да 1.8s
+  q16  k=4 recall=None facts=None cite=нет 1.6s
+  q17  k=4 recall=None facts=None cite=нет 2.3s
+  q18  k=4 recall=None facts=None cite=нет 3.5s
+  q19  k=4 recall=None facts=None cite=нет 2.2s
+  q20  k=4 recall=None facts=None cite=нет 2.7s
+{
+  "k": 4,
+  "n_total": 20,
+  "n_answerable": 15,
+  "n_not_answerable": 5,
+  "recall_at_k": 0.967,
+  "mrr": 1.0,
+  "facts_coverage": 0.589,
+  "citation_valid_rate": 0.867,
+  "judge": {
+    "correctness": null,
+    "completeness": null,
+    "grounding": null,
+    "citation": null,
+    "refusal": null
+  },
+  "judge_total_0_10": null,
+  "correct_refusal_rate": 1.0,
+  "correct_refusals": 5,
+  "avg_context_chars": 1429.4,
+  "avg_total_s": 4.26,
+  "avg_search_ms": 21.098
+}
+
+=== top-k = 8 ===
+  q01  k=8 recall=1.0 facts=0.5 cite=да 6.4s
+  q02  k=8 recall=1.0 facts=1.0 cite=да 3.0s
+  q03  k=8 recall=1.0 facts=1.0 cite=да 2.5s
+  q04  k=8 recall=1.0 facts=0.333 cite=да 7.9s
+  q05  k=8 recall=1.0 facts=1.0 cite=да 2.7s
+  q06  k=8 recall=1.0 facts=0.0 cite=да 4.4s
+  q07  k=8 recall=1.0 facts=1.0 cite=да 6.0s
+  q08  k=8 recall=1.0 facts=0.0 cite=да 3.6s
+  q09  k=8 recall=1.0 facts=0.5 cite=да 3.4s
+  q10  k=8 recall=1.0 facts=1.0 cite=нет 13.1s
+  q11  k=8 recall=0.5 facts=0.0 cite=нет 6.6s
+  q12  k=8 recall=1.0 facts=0.5 cite=да 15.5s
+  q13  k=8 recall=1.0 facts=0.5 cite=да 3.2s
+  q14  k=8 recall=1.0 facts=1.0 cite=да 3.5s
+  q15  k=8 recall=1.0 facts=1.0 cite=да 1.9s
+  q16  k=8 recall=None facts=None cite=нет 2.3s
+  q17  k=8 recall=None facts=None cite=нет 4.9s
+  q18  k=8 recall=None facts=None cite=нет 3.1s
+  q19  k=8 recall=None facts=None cite=нет 5.1s
+  q20  k=8 recall=None facts=None cite=нет 1.7s
+{
+  "k": 8,
+  "n_total": 20,
+  "n_answerable": 15,
+  "n_not_answerable": 5,
+  "recall_at_k": 0.967,
+  "mrr": 1.0,
+  "facts_coverage": 0.622,
+  "citation_valid_rate": 0.867,
+  "judge": {
+    "correctness": null,
+    "completeness": null,
+    "grounding": null,
+    "citation": null,
+    "refusal": null
+  },
+  "judge_total_0_10": null,
+  "correct_refusal_rate": 1.0,
+  "correct_refusals": 5,
+  "avg_context_chars": 2890.9,
+  "avg_total_s": 5.04,
+  "avg_search_ms": 22.13
+}
+
+Сводка сохранена: /home/zoro/study/AI_Sec/lab08/src/../results/summary.json
