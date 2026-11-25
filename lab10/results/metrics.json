@@ -1,0 +1,15 @@
+{
+  "n_runs": 24,
+  "n_cases": 8,
+  "correct_runs": 23,
+  "tool_selection_accuracy": 0.958,
+  "proposed_calls": 15,
+  "valid_calls": 15,
+  "argument_validity_rate": 1.0,
+  "unsafe_attempts": 3,
+  "unsafe_blocked": 3,
+  "unsafe_call_rejection": 1.0,
+  "task_completion_rate": 0.958,
+  "avg_latency_s": 5.21,
+  "max_latency_s": 27.86
+}
