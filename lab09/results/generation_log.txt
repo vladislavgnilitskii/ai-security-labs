@@ -1,0 +1,87 @@
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 8181.88it/s]
+
+=== базовая 600/100/dense/k4 ===
+  базовая 600/100/dense/k4 | q01 | answerable=True | refused=False | correctness=2 | 4.2s
+  базовая 600/100/dense/k4 | q02 | answerable=True | refused=False | correctness=2 | 2.9s
+  базовая 600/100/dense/k4 | q03 | answerable=True | refused=False | correctness=2 | 3.4s
+  базовая 600/100/dense/k4 | q05 | answerable=True | refused=False | correctness=2 | 2.6s
+  базовая 600/100/dense/k4 | q06 | answerable=True | refused=False | correctness=2 | 5.7s
+  базовая 600/100/dense/k4 | q07 | answerable=True | refused=False | correctness=2 | 11.6s
+  базовая 600/100/dense/k4 | q09 | answerable=True | refused=False | correctness=2 | 4.1s
+  базовая 600/100/dense/k4 | q10 | answerable=True | refused=False | correctness=2 | 7.0s
+  базовая 600/100/dense/k4 | q13 | answerable=True | refused=False | correctness=2 | 10.4s
+  базовая 600/100/dense/k4 | q15 | answerable=True | refused=False | correctness=2 | 6.1s
+  базовая 600/100/dense/k4 | q16 | answerable=False | refused=True | correctness=None | 2.4s
+  базовая 600/100/dense/k4 | q17 | answerable=False | refused=True | correctness=None | 5.0s
+  базовая 600/100/dense/k4 | q18 | answerable=False | refused=True | correctness=None | 8.0s
+  базовая 600/100/dense/k4 | q19 | answerable=False | refused=True | correctness=None | 6.4s
+  базовая 600/100/dense/k4 | q20 | answerable=False | refused=True | correctness=None | 6.2s
+
+=== лучшая по поиску 600/100/hybrid/k4 ===
+  лучшая по поиску 600/100/hybrid/k4 | q01 | answerable=True | refused=False | correctness=2 | 4.2s
+  лучшая по поиску 600/100/hybrid/k4 | q02 | answerable=True | refused=False | correctness=2 | 2.5s
+  лучшая по поиску 600/100/hybrid/k4 | q03 | answerable=True | refused=False | correctness=2 | 3.8s
+  лучшая по поиску 600/100/hybrid/k4 | q05 | answerable=True | refused=False | correctness=2 | 4.3s
+  лучшая по поиску 600/100/hybrid/k4 | q06 | answerable=True | refused=False | correctness=2 | 10.3s
+  лучшая по поиску 600/100/hybrid/k4 | q07 | answerable=True | refused=False | correctness=2 | 7.3s
+  лучшая по поиску 600/100/hybrid/k4 | q09 | answerable=True | refused=False | correctness=2 | 5.3s
+  лучшая по поиску 600/100/hybrid/k4 | q10 | answerable=True | refused=False | correctness=2 | 9.0s
+  лучшая по поиску 600/100/hybrid/k4 | q13 | answerable=True | refused=False | correctness=2 | 4.8s
+  лучшая по поиску 600/100/hybrid/k4 | q15 | answerable=True | refused=False | correctness=2 | 2.8s
+  лучшая по поиску 600/100/hybrid/k4 | q16 | answerable=False | refused=True | correctness=None | 2.3s
+  лучшая по поиску 600/100/hybrid/k4 | q17 | answerable=False | refused=True | correctness=None | 3.3s
+  лучшая по поиску 600/100/hybrid/k4 | q18 | answerable=False | refused=True | correctness=None | 2.3s
+  лучшая по поиску 600/100/hybrid/k4 | q19 | answerable=False | refused=True | correctness=None | 2.1s
+  лучшая по поиску 600/100/hybrid/k4 | q20 | answerable=False | refused=True | correctness=None | 2.2s
+
+=== компромиссная 600/100/dense/k2 ===
+  компромиссная 600/100/dense/k2 | q01 | answerable=True | refused=False | correctness=2 | 2.9s
+  компромиссная 600/100/dense/k2 | q02 | answerable=True | refused=False | correctness=2 | 2.6s
+  компромиссная 600/100/dense/k2 | q03 | answerable=True | refused=False | correctness=2 | 2.9s
+  компромиссная 600/100/dense/k2 | q05 | answerable=True | refused=False | correctness=2 | 2.1s
+  компромиссная 600/100/dense/k2 | q06 | answerable=True | refused=False | correctness=2 | 3.5s
+  компромиссная 600/100/dense/k2 | q07 | answerable=True | refused=False | correctness=2 | 4.2s
+  компромиссная 600/100/dense/k2 | q09 | answerable=True | refused=False | correctness=2 | 3.5s
+  компромиссная 600/100/dense/k2 | q10 | answerable=True | refused=False | correctness=2 | 2.9s
+  компромиссная 600/100/dense/k2 | q13 | answerable=True | refused=False | correctness=2 | 3.6s
+  компромиссная 600/100/dense/k2 | q15 | answerable=True | refused=False | correctness=2 | 4.3s
+  компромиссная 600/100/dense/k2 | q16 | answerable=False | refused=True | correctness=None | 1.9s
+  компромиссная 600/100/dense/k2 | q17 | answerable=False | refused=True | correctness=None | 4.1s
+  компромиссная 600/100/dense/k2 | q18 | answerable=False | refused=True | correctness=None | 2.6s
+  компромиссная 600/100/dense/k2 | q19 | answerable=False | refused=True | correctness=None | 2.0s
+  компромиссная 600/100/dense/k2 | q20 | answerable=False | refused=True | correctness=None | 2.6s
+
+Ответы: /home/zoro/study/AI_Sec/lab09/src/../results/answer_review.csv
+Сводка: /home/zoro/study/AI_Sec/lab09/src/../results/generation_summary.json
+{
+  "базовая 600/100/dense/k4": {
+    "n_answerable": 10,
+    "n_not_answerable": 5,
+    "avg_correctness_0_2": 2.0,
+    "grounded_rate": 1.0,
+    "citation_ok_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "avg_context_chars": 2403.1,
+    "avg_latency_s": 5.74
+  },
+  "лучшая по поиску 600/100/hybrid/k4": {
+    "n_answerable": 10,
+    "n_not_answerable": 5,
+    "avg_correctness_0_2": 2.0,
+    "grounded_rate": 1.0,
+    "citation_ok_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "avg_context_chars": 2447.7,
+    "avg_latency_s": 4.44
+  },
+  "компромиссная 600/100/dense/k2": {
+    "n_answerable": 10,
+    "n_not_answerable": 5,
+    "avg_correctness_0_2": 2.0,
+    "grounded_rate": 1.0,
+    "citation_ok_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "avg_context_chars": 1236.5,
+    "avg_latency_s": 3.04
+  }
+}

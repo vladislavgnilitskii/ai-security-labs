@@ -1,0 +1,7 @@
+sentence-transformers
+numpy
+pandas
+scikit-learn
+matplotlib
+openai
+python-dotenv

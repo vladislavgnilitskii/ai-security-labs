@@ -1,0 +1,32 @@
+{
+  "базовая 600/100/dense/k4": {
+    "n_answerable": 10,
+    "n_not_answerable": 5,
+    "avg_correctness_0_2": 2.0,
+    "grounded_rate": 1.0,
+    "citation_ok_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "avg_context_chars": 2403.1,
+    "avg_latency_s": 5.74
+  },
+  "лучшая по поиску 600/100/hybrid/k4": {
+    "n_answerable": 10,
+    "n_not_answerable": 5,
+    "avg_correctness_0_2": 2.0,
+    "grounded_rate": 1.0,
+    "citation_ok_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "avg_context_chars": 2447.7,
+    "avg_latency_s": 4.44
+  },
+  "компромиссная 600/100/dense/k2": {
+    "n_answerable": 10,
+    "n_not_answerable": 5,
+    "avg_correctness_0_2": 2.0,
+    "grounded_rate": 1.0,
+    "citation_ok_rate": 1.0,
+    "correct_refusal_rate": 1.0,
+    "avg_context_chars": 1236.5,
+    "avg_latency_s": 3.04
+  }
+}

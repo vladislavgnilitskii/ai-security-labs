@@ -1,0 +1,10 @@
+﻿chunk_size,overlap,top_k,mode,n_chunks,n_questions,hit_at_k,doc_recall_at_k,mrr_at_k,avg_context_chars,avg_unique_docs,experiment_id,build_seconds,embedding_model,avg_search_ms,seed,timestamp
+600,100,4,dense,34,15,1.0,0.9,0.9667,2194.4,2.47,base_dense_600_100_k4,1.383,paraphrase-multilingual-MiniLM-L12-v2,24.28,772,2026-11-25T16:56:07
+300,100,4,dense,75,15,1.0,0.9333,0.8889,1159.7,1.93,chunk_300_100_dense_k4,1.599,paraphrase-multilingual-MiniLM-L12-v2,27.19,895,2026-11-25T16:56:11
+1200,100,4,dense,16,15,1.0,0.9333,0.9556,3704.4,3.27,chunk_1200_100_dense_k4,0.599,paraphrase-multilingual-MiniLM-L12-v2,26.68,943,2026-11-25T16:56:13
+600,0,4,dense,30,15,1.0,0.9667,0.9222,2244.7,2.67,chunk_600_0_dense_k4,1.185,paraphrase-multilingual-MiniLM-L12-v2,27.11,801,2026-11-25T16:56:17
+600,200,4,dense,39,15,1.0,0.9333,0.9667,2270.0,2.33,chunk_600_200_dense_k4,1.66,paraphrase-multilingual-MiniLM-L12-v2,26.57,899,2026-11-25T16:56:20
+600,100,2,dense,34,15,0.9333,0.8667,0.9333,1131.1,1.33,chunk_600_100_dense_k2,1.213,paraphrase-multilingual-MiniLM-L12-v2,23.92,896,2026-11-25T16:56:24
+600,100,8,dense,34,15,1.0,0.9667,0.9667,4385.7,4.53,chunk_600_100_dense_k8,1.351,paraphrase-multilingual-MiniLM-L12-v2,23.82,902,2026-11-25T16:56:27
+600,100,4,hybrid,34,15,1.0,0.9667,0.9667,2275.4,2.67,chunk_600_100_hybrid_k4,1.212,paraphrase-multilingual-MiniLM-L12-v2,27.11,13,2026-11-25T16:56:30
+600,100,4,rerank,34,15,1.0,0.9667,0.9667,2234.9,2.53,chunk_600_100_rerank_k4,1.206,paraphrase-multilingual-MiniLM-L12-v2,26.21,14,2026-11-25T16:56:33

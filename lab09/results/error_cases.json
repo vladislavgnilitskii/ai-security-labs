@@ -1,0 +1,78 @@
+[
+  {
+    "type": "ошибка поиска (этап retrieval)",
+    "experiment_id": "base_dense_600_100_k4",
+    "question_id": "q01",
+    "question": "Что делать при подозрении на компрометацию учётной записи?",
+    "gold_doc_ids": [
+      "policy_accounts",
+      "policy_kb_faq"
+    ],
+    "recall": 0.5,
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "policy_kb_faq:0",
+        "doc_id": "policy_kb_faq",
+        "score": 0.5962
+      },
+      {
+        "rank": 2,
+        "chunk_id": "policy_phishing:0",
+        "doc_id": "policy_phishing",
+        "score": 0.5524
+      },
+      {
+        "rank": 3,
+        "chunk_id": "policy_access:3",
+        "doc_id": "policy_access",
+        "score": 0.5486
+      },
+      {
+        "rank": 4,
+        "chunk_id": "policy_incident:2",
+        "doc_id": "policy_incident",
+        "score": 0.5448
+      }
+    ],
+    "explanation": "Эталонный документ отсутствует в top-k: сначала выбирается более семантически близкий документ, а нужный остаётся вне выдачи. Причина на уровне dense-поиска, а не генерации — ответ модели не мог опираться на не переданный контекст."
+  },
+  {
+    "type": "цена мелкого фрагмента (граница окна)",
+    "experiment_id": "chunk_300_100_dense_k4",
+    "question_id": "q01",
+    "question": "Что делать при подозрении на компрометацию учётной записи?",
+    "gold_doc_ids": [
+      "policy_accounts",
+      "policy_kb_faq"
+    ],
+    "recall": 0.5,
+    "retrieved": [
+      {
+        "rank": 1,
+        "chunk_id": "policy_access:8",
+        "doc_id": "policy_access",
+        "score": 0.5737
+      },
+      {
+        "rank": 2,
+        "chunk_id": "policy_access:7",
+        "doc_id": "policy_access",
+        "score": 0.5656
+      },
+      {
+        "rank": 3,
+        "chunk_id": "policy_incident:3",
+        "doc_id": "policy_incident",
+        "score": 0.5647
+      },
+      {
+        "rank": 4,
+        "chunk_id": "policy_kb_faq:4",
+        "doc_id": "policy_kb_faq",
+        "score": 0.561
+      }
+    ],
+    "explanation": "При chunk_size = 300 логическая мысль документа режется на два фрагмента, и top-k заполняется кусками одного документа вместо разных документов: эталонный второй документ не попадает в выдачу."
+  }
+]
