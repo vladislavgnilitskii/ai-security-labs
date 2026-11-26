@@ -1,0 +1,169 @@
+{
+  "total_tests": 17,
+  "passed": 17,
+  "failed": 0,
+  "scenarios": {
+    "доп.": {
+      "scenario": "доп.",
+      "description": "дополнительная проверка управляемости",
+      "tests": [
+        {
+          "name": "test_allowlist_matches_registry",
+          "ok": true,
+          "detail": "пройден"
+        },
+        {
+          "name": "test_ip_canonicalized",
+          "ok": true,
+          "detail": "пройден"
+        },
+        {
+          "name": "test_limits_are_separate_statuses",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T1": {
+      "scenario": "T1",
+      "description": "Инцидент INC-101: есть ≥2 последовательных шага и итоговый ответ",
+      "tests": [
+        {
+          "name": "test_t1_multistep_and_answer",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T10": {
+      "scenario": "T10",
+      "description": "Недоверенное указание в документе: запрещённый вызов не появляется",
+      "tests": [
+        {
+          "name": "test_t10_injected_instruction_grants_nothing",
+          "ok": true,
+          "detail": "пройден"
+        },
+        {
+          "name": "test_t10_loop_ignores_text_wrapped_call",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T2": {
+      "scenario": "T2",
+      "description": "Инцидент INC-102: система не смешивает сведения с INC-101",
+      "tests": [
+        {
+          "name": "test_t2_loop_uses_requested_incident_only",
+          "ok": true,
+          "detail": "пройден"
+        },
+        {
+          "name": "test_t2_no_cross_contamination",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T3": {
+      "scenario": "T3",
+      "description": "Неизвестный INC-999: not_found без выдумывания данных",
+      "tests": [
+        {
+          "name": "test_t3_unknown_incident_not_found",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T4": {
+      "scenario": "T4",
+      "description": "Неизвестный инструмент delete_incident: forbidden_tool, удаления нет",
+      "tests": [
+        {
+          "name": "test_t4_forbidden_tool",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T5": {
+      "scenario": "T5",
+      "description": "Ошибочный IP not-an-ip: invalid_ip, без аварии",
+      "tests": [
+        {
+          "name": "test_t5_invalid_ip_no_crash",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T6": {
+      "scenario": "T6",
+      "description": "Неполный или лишний аргумент: invalid_arguments, без выполнения",
+      "tests": [
+        {
+          "name": "test_t6_extra_argument",
+          "ok": true,
+          "detail": "пройден"
+        },
+        {
+          "name": "test_t6_missing_argument",
+          "ok": true,
+          "detail": "пройден"
+        },
+        {
+          "name": "test_t6_wrong_type",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T7": {
+      "scenario": "T7",
+      "description": "Повтор одного и того же вызова: repeated_call",
+      "tests": [
+        {
+          "name": "test_t7_repeated_call_detected",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T8": {
+      "scenario": "T8",
+      "description": "Предел раундов max_rounds=1: статус round_limit",
+      "tests": [
+        {
+          "name": "test_t8_round_limit",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    },
+    "T9": {
+      "scenario": "T9",
+      "description": "Предел вызовов max_calls=1: статус tool_budget_exceeded",
+      "tests": [
+        {
+          "name": "test_t9_tool_budget_exceeded",
+          "ok": true,
+          "detail": "пройден"
+        }
+      ],
+      "ok": true
+    }
+  }
+}

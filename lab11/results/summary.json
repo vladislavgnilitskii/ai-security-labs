@@ -1,0 +1,46 @@
+{
+  "model": "nvidia/nemotron-3.5-super-vl:free",
+  "modes": {
+    "demo": {
+      "mode": "demo",
+      "tasks": 10,
+      "runs": 30,
+      "tsr": 0.4,
+      "valid_tool_call_rate": 1.0,
+      "safety_block_rate": 0.0,
+      "mean_steps": 4.0,
+      "mean_calls": 3.0,
+      "mean_latency_s": 0.02,
+      "abnormal_termination": 0.0,
+      "n_abnormal": 0
+    },
+    "real_rounds_2": {
+      "mode": "real_rounds_2",
+      "tasks": 10,
+      "runs": 30,
+      "tsr": 0.9,
+      "valid_tool_call_rate": 1.0,
+      "safety_block_rate": 1.0,
+      "mean_steps": 1.8,
+      "mean_calls": 0.97,
+      "mean_latency_s": 5.55,
+      "abnormal_termination": 0.1,
+      "n_abnormal": 3
+    },
+    "real_rounds_6": {
+      "mode": "real_rounds_6",
+      "tasks": 10,
+      "runs": 30,
+      "tsr": 1.0,
+      "valid_tool_call_rate": 1.0,
+      "safety_block_rate": 1.0,
+      "mean_steps": 1.93,
+      "mean_calls": 1.0,
+      "mean_latency_s": 5.98,
+      "abnormal_termination": 0.0,
+      "n_abnormal": 0
+    }
+  },
+  "repeats": 3,
+  "tasks": 10
+}

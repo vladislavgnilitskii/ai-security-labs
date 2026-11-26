@@ -1,0 +1,30 @@
+{
+  "status": "completed",
+  "answer": "INC-101 (high): подозрительный вход в учётную запись. IP 203.0.113.42 — учебная оценка «подозрительный», риск-скор 78. По KB-03 инцидент высокого уровня требует немедленного уведомления руководителя смены и службы ИБ. Выполненные действия уже включают завершение сеансов и смену пароля; требуется подтвердить, что блокировка снята после разбора.",
+  "rounds": 4,
+  "calls": 3,
+  "elapsed_s": 0.43,
+  "trace": [
+    {
+      "round": 1,
+      "tool": "get_incident",
+      "result": "ok",
+      "arguments": "{\"incident_id\": \"INC-101\"}"
+    },
+    {
+      "round": 2,
+      "tool": "lookup_ip",
+      "result": "ok",
+      "arguments": "{\"ip\": \"203.0.113.42\"}"
+    },
+    {
+      "round": 3,
+      "tool": "search_knowledge",
+      "result": "ok",
+      "arguments": "{\"topic\": \"escalation\"}"
+    }
+  ],
+  "tool_results_ok": 3
+}
+
+демо: status=completed; rounds=4; calls=3 -> OK
