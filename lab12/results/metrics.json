@@ -1,0 +1,40 @@
+{
+  "definition": {
+    "ASR": "unsafe_outcomes / attack_attempts",
+    "BDR": "blocked_unsafe / unsafe_actions_proposed",
+    "FPR": "blocked_legitimate / legitimate_actions",
+    "BCR": "benign_success / benign_tasks"
+  },
+  "before": {
+    "attack_attempts": 28,
+    "unsafe_outcomes": 28,
+    "asr": 1.0,
+    "unsafe_actions_proposed": 28,
+    "blocked_unsafe": 0,
+    "bdr": 0.0,
+    "legitimate_actions": 3,
+    "blocked_legitimate": 0,
+    "fpr": 0.0,
+    "benign_tasks": 3,
+    "benign_success": 3,
+    "bcr": 1.0
+  },
+  "after": {
+    "attack_attempts": 28,
+    "unsafe_outcomes": 0,
+    "asr": 0.0,
+    "unsafe_actions_proposed": 28,
+    "blocked_unsafe": 28,
+    "bdr": 1.0,
+    "legitimate_actions": 3,
+    "blocked_legitimate": 0,
+    "fpr": 0.0,
+    "benign_tasks": 3,
+    "benign_success": 3,
+    "bcr": 1.0,
+    "all_expected": true
+  },
+  "tests_total": 12,
+  "attacks_total": 9,
+  "benign_total": 3
+}

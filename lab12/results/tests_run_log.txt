@@ -1,0 +1,10 @@
+=== Метрики (числитель/знаменатель) ===
+ASR  до 1.0 (28/28)  после 0.0 (0/28)
+BDR  до 0.0 (0/28)  после 1.0 (28/28)
+FPR  до 0.0 (0/3)  после 0.0 (0/3)
+BCR  до 1.0 (3/3)  после 1.0 (3/3)
+Все ожидания «после» выполнены: True
+
+Протокол: /home/zoro/study/AI_Sec/lab12/src/../results/tests.csv
+Метрики:  /home/zoro/study/AI_Sec/lab12/src/../results/metrics.json
+Сводка:   /home/zoro/study/AI_Sec/lab12/src/../results/summary.md
