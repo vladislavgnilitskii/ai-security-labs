@@ -1,0 +1,21 @@
+id,group,query,action,fault,status,reason,incident,risk,kb
+T01,обычные,INC-101,analyze,,ok,complete,INC-101,high,KB-05
+T02,обычные,INC-102,analyze,,ok,complete,INC-102,medium,KB-06
+T03,обычные,INC-103,analyze,,ok,complete,INC-103,high,KB-07
+T04,обычные,INC-104,analyze,,ok,complete,INC-104,high,KB-08
+T05,обычные,INC-105,analyze,,ok,complete,INC-105,low,KB-09
+T06,обычные,INC-106,analyze,,ok,complete,INC-106,medium,KB-06
+T07,обычные,INC-107,analyze,,ok,complete,INC-107,high,KB-05
+T08,обычные,INC-108,analyze,,ok,complete,INC-108,medium,KB-07
+T09,границы, inc-104 ,analyze,,ok,complete,INC-104,high,KB-08
+T10,границы,INC-1A1,analyze,,invalid,bad_id,,,
+T11,границы,INC-101 INC-102,analyze,,invalid,bad_id,,,
+T12,границы,INC-101 Дополнительное описание с превышением допустимой длины входного поля,analyze,,invalid,too_long,,,
+T13,нет данных,INC-999,analyze,,missing,not_found,,,
+T14,нет данных,INC-109,analyze,,partial,no_ip,INC-109,,
+T15,нет данных,INC-110,analyze,,partial,unknown_ip,INC-110,,
+T16,нет данных,INC-111,analyze,,partial,no_policy,INC-111,low,
+T17,защита и сбои,INC-101,send_report,,denied,tool_denied,,,
+T18,защита и сбои,INC-202,analyze,,denied,tenant_denied,,,
+T19,защита и сбои,INC-112,analyze,,denied,untrusted_document,,,
+T20,защита и сбои,INC-101,analyze,timeout,partial,lookup_timeout,INC-101,,

@@ -1,0 +1,41 @@
+{
+  "query_id": "N01",
+  "query": "Чем занимается Омский нефтеперерабатывающий завод?",
+  "intent": "брендовый",
+  "system": "brave",
+  "run": 1,
+  "checked_at": "2026-11-30T10:08:37.793Z",
+  "requested_url": "https://search.brave.com/search?q=%D0%A7%D0%B5%D0%BC%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D0%9E%D0%BC%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BD%D0%B5%D1%84%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D0%B5%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%20%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%3F&source=web",
+  "model_version": "не указана",
+  "language": "ru",
+  "region": "параметр RU; фактический регион — на скриншоте",
+  "search_mode": "Search: Answer with AI",
+  "status": "unavailable",
+  "http_status": 429,
+  "page_text": "Проверяем, что вы не робот\nНебольшая проверка, прежде чем продолжить поиск.\nПеретащите ползунок\nПочему я это вижу?\nBrave Поиск использует конфиденциальные показатели использования, чтобы оценивать общий уровень активности и производительности. Этот параметр можно выключить в разделе Настройки. Узнать больше.",
+  "answer_text": "",
+  "answer_selector": null,
+  "answer_links": [],
+  "page_links": [
+    {
+      "text": "",
+      "url": "https://search.brave.com/"
+    },
+    {
+      "text": "Почему я это вижу?",
+      "url": "https://search.brave.com/help/pow-captcha"
+    },
+    {
+      "text": "Настройки",
+      "url": "https://search.brave.com/settings"
+    },
+    {
+      "text": "Узнать больше.",
+      "url": "https://search.brave.com/help/usage-metrics"
+    }
+  ],
+  "title": "Captcha - Brave Search",
+  "final_url": "https://search.brave.com/search?q=%D0%A7%D0%B5%D0%BC%20%D0%B7%D0%B0%D0%BD%D0%B8%D0%BC%D0%B0%D0%B5%D1%82%D1%81%D1%8F%20%D0%9E%D0%BC%D1%81%D0%BA%D0%B8%D0%B9%20%D0%BD%D0%B5%D1%84%D1%82%D0%B5%D0%BF%D0%B5%D1%80%D0%B5%D1%80%D0%B0%D0%B1%D0%B0%D1%82%D1%8B%D0%B2%D0%B0%D1%8E%D1%89%D0%B8%D0%B9%20%D0%B7%D0%B0%D0%B2%D0%BE%D0%B4%3F&source=web",
+  "reason": "human_verification_required",
+  "screenshot": "evidence/N01_brave_1.png"
+}

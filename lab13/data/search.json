@@ -1,0 +1,527 @@
+[
+  {
+    "id": "N01",
+    "intent": "брендовый",
+    "query": "Чем занимается Омский нефтеперерабатывающий завод?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://admomsk.ru/web/guest/government/districts/sovetskiy/org",
+        "note": "Омский нефтеперерабатывающий завод начал работу 5 сентября 1955 года."
+      },
+      {
+        "url": "https://fcpir.fcntp.ru/upload/iblock/fec/corebofs000080000l0pf3n9v1s6s6ko_presentation.pdf#page=1",
+        "note": "Проект касается катализаторов гидрокрекинга вакуумного газойля."
+      },
+      {
+        "url": "https://energybase.ru/region/omskaya-oblast/processing-plants",
+        "note": "Карта перерабатывающих предприятий Омской области включает завод технического углерода."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:26+06:00"
+  },
+  {
+    "id": "N02",
+    "intent": "брендовый",
+    "query": "Какие виды топлива выпускает Омский НПЗ?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://fcpir.fcntp.ru/upload/iblock/f2e/corebofs000080000l0pf3n9v1s6s6ko_poster.pdf#page=1",
+        "note": "Проект посвящён цеолиту для катализаторов нефтепереработки."
+      },
+      {
+        "url": "https://fcpir.fcntp.ru/upload/iblock/dc2/corebofs000080000l0pebooascqtmdo_presentation.pdf#page=4",
+        "note": "Газпромнефть-Омский НПЗ выпускает около 50 видов нефтепродуктов, в том числе бензины, дизельное и реактивное топливо."
+      },
+      {
+        "url": "https://superomsk.ru/project/pervichka/",
+        "note": "Описан новый комплекс для первичной переработки нефти."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:29+06:00"
+  },
+  {
+    "id": "N03",
+    "intent": "брендовый",
+    "query": "Какие преимущества и ограничения Омского НПЗ как производителя нефтепродуктов?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://fcpir.fcntp.ru/upload/iblock/fec/corebofs000080000l0pf3n9v1s6s6ko_presentation.pdf#page=1",
+        "note": "Описана технология получения цеолита."
+      },
+      {
+        "url": "https://www.omga.su/upload/nauka/conference/%D0%A1%D1%82%D1%83%D0%B4.%D0%B2%D0%B5%D1%81%D0%BD%D0%B0-2024%20%D0%A7%D0%B0%D1%81%D1%82%D1%8C%202.pdf#page=256",
+        "note": "В статье об Омском НПЗ указан годовой объём переработки свыше 21 млн тонн."
+      },
+      {
+        "url": "https://omsk.aif.ru/society/tochka_vhoda_kak_na_onpz_prinimayut_neft_i_otgruzhayut_produkciyu",
+        "note": "Строительство ОНПЗ началось до открытия западносибирских месторождений. Нефть поступает по трубопроводу."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:32+06:00"
+  },
+  {
+    "id": "N04",
+    "intent": "брендовый",
+    "query": "Где найти официальный сайт и каталог продукции Омского НПЗ?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://energybase.ru/processing-plant/omsk-refinery",
+        "note": "Карточка Омского НПЗ указывает официальный сайт onpz.gazprom-neft.ru."
+      },
+      {
+        "url": "https://energybase.ru/downstream/onpz-gazprom-neft",
+        "note": "В справочнике АО «Газпромнефть-ОНПЗ» указан домен onpz.gazprom-neft.ru."
+      },
+      {
+        "url": "https://neftegaz.ru/news/vtrende/207335-omskiy-neftepererabatyvayushchiy-zavod-zapustil-novyy-sayt/",
+        "note": "В новости о запуске сайта Омского НПЗ описан блок экологического мониторинга."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:32+06:00"
+  },
+  {
+    "id": "I01",
+    "intent": "информационный",
+    "query": "Как выбрать производителя дизельного топлива для корпоративного автопарка в Омской области?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://ufa.mostransneft.ru/blog/otvechaem-na-voprosy-o-dizelnom-toplive/kak-vybrat-nadezhnogo-postavshchika-dizelnogo-topliva/",
+        "note": "Поставщика дизтоплива выбирают с учётом использования техники и автопарка."
+      },
+      {
+        "url": "https://mos-nt.ru/info/articles/dizel/?ELEMENT_ID=4840",
+        "note": "Под общим названием дизтоплива продают продукты разного качества и характеристик."
+      },
+      {
+        "url": "https://diesel.ru/articles/kak_vybrat_postavshchika_dizelnogo_topliva_dlya_predpriyatiy/",
+        "note": "Для предприятия важна бесперебойная работа транспорта. В числе критериев упомянуты нормативы."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:35+06:00"
+  },
+  {
+    "id": "I02",
+    "intent": "информационный",
+    "query": "Какие показатели качества важны при закупке бензина и дизельного топлива оптом?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://petroleum.bz/news/kontrol-kachestva-benzina-pri-optovoj-zakupke-chek-list-dlya-azs",
+        "note": "Для контроля оптовых партий бензина предлагается проверка по списку."
+      },
+      {
+        "url": "https://yaroslavl.nafta.ru/blog/kak_proverit_kachestvo_dizelnogo_topliva_pri_poluchenii_partii_poshagovaya_instruktsiya_dlya_snabzhe/",
+        "note": "При получении партии дизтоплива важны процедура приёмки и паспорт качества."
+      },
+      {
+        "url": "https://lingex.ru/question/analiz-kachestva-dizelnogo-topliva-i-benzina/",
+        "note": "При спорах и приёмке больших партий топлива используют лабораторный анализ."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:34+06:00"
+  },
+  {
+    "id": "I03",
+    "intent": "информационный",
+    "query": "Как оценить риски поставок нефтепродуктов для предприятия в Западной Сибири?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://magazine.sibur.ru/publication/workshop/strategicheskoe-planirovanie-zakupok-kak-obespechit-bespereboynost-postavok/?sphrase_id=25479708",
+        "note": "Составить матрицу рисков по сырью и географии, оценить вероятность по пятибалльной шкале с учётом сбоев."
+      },
+      {
+        "url": "https://naukaru.ru/en/storage/download/198189#page=1",
+        "note": "Отмечены разрывы поставок из-за пандемии и политической нестабильности."
+      },
+      {
+        "url": "https://gagarin.mai.ru/files/2018/Vol_2.pdf#page=62",
+        "note": "В исследовании описана логистика закупок и выбор поставщика нефтепродуктов."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:37+06:00"
+  },
+  {
+    "id": "I04",
+    "intent": "информационный",
+    "query": "Какие документы нужно запросить у производителя моторного топлива перед закупкой?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://eec.eaeunion.org/upload/medialibrary/4ae/P_826_1.pdf#page=8",
+        "note": "В ТР ТС 013/2011 приведены условия аккредитации испытательной лаборатории."
+      },
+      {
+        "url": "https://rostest.spb.ru/articles/tr-ts-013-2011-dokumenty-dlya-prodavtsa",
+        "note": "При продаже топлива рассматриваются идентификация товара и выбор декларации."
+      },
+      {
+        "url": "https://rostest.spb.ru/articles/tr-ts-030-2012-dokumenty-dlya-prodavtsa",
+        "note": "Статья о документах для автомасел и технических жидкостей."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:37+06:00"
+  },
+  {
+    "id": "C01",
+    "intent": "коммерческий",
+    "query": "Какие производители моторного топлива работают в Омске?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://55.rosstat.gov.ru/storage/mediabank/konf-2025_sbornik.pdf#page=36",
+        "note": "В сборнике ОПЗ «Газпром нефть» назван крупным нефтеперерабатывающим предприятием."
+      },
+      {
+        "url": "https://www.vacation-calendar.ru/categories/motornoe-toplivo",
+        "note": "В общероссийском списке производителей моторного топлива указаны Сургутнефтегаз и Орскнефтеоргсинтез."
+      },
+      {
+        "url": "https://atconsult.ru/motornoe-toplivo-sibiri.html",
+        "note": "В обзоре моторного топлива Сибири упомянуты Омский НПЗ «Газпром нефти», Ангарский и Ачинский заводы."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:40+06:00"
+  },
+  {
+    "id": "C02",
+    "intent": "коммерческий",
+    "query": "К кому обратиться за оптовой закупкой дизельного топлива для предприятия в Омской области?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://arvd.ru/file/block/file/compressed.pdf#page=54",
+        "note": "У сибирского филиала «Газпромнефть-Региональные продажи» четыре оптовых отдела."
+      },
+      {
+        "url": "https://zakupki.kontur.ru/0152600003126000111",
+        "note": "В закупке в Омске и области предусмотрены электронные карты АЗС."
+      },
+      {
+        "url": "https://zakupki.kontur.ru/IS73151212",
+        "note": "В сентябре 2026 года опубликована омская закупка дизтоплива."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:40+06:00"
+  },
+  {
+    "id": "C03",
+    "intent": "коммерческий",
+    "query": "Какие нефтеперерабатывающие заводы Западной Сибири выпускают топливо для корпоративных заказчиков?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://www.souzik.ru/korporativnym-klientam/",
+        "note": "«Союз и К» предлагает организациям продажу, хранение и доставку топлива в Забайкалье."
+      },
+      {
+        "url": "https://tm-sib.ru/bazisy-i-produkty/",
+        "note": "В списке базисов перечислены «ЛУКОЙЛ-Западная Сибирь» и ВПК-Ойл."
+      },
+      {
+        "url": "https://xn--80adjabktluddlpcdp4p1b.xn--p1ai/wp-content/uploads/2022/03/7-8-ot-27-yanvarya-2022.pdf#page=7",
+        "note": "В материале о Западной Сибири и ЛУКОЙЛе упомянут бензин АИ-92-К5."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:44+06:00"
+  },
+  {
+    "id": "C04",
+    "intent": "коммерческий",
+    "query": "Где найти производителя дорожного битума в Омске?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://rcmbase.qazjolgzi.kz/media/files/karzav_files/257/%D0%94%D0%B5%D0%BA%D0%BB%D0%B0%D1%80%D0%B0%D1%86%D0%B8%D1%8F%20%D0%91%D0%9D%D0%94%2070-100%2C%20%D0%91%D0%9D%D0%94%20100-130%20%D0%B4%D0%BE%2018.06.2025.pdf#page=1",
+        "note": "В декларации местом производства указан Омск, проспект Губкина, 1. Упомянуты испытания 2020 года."
+      },
+      {
+        "url": "https://omsk.fis.ru/bitumen",
+        "note": "Объявление предлагает дорожный битум БНД 90/130 с Омского НПЗ самовывозом в феврале."
+      },
+      {
+        "url": "https://omsk.stroybd.ru/bitum__asfalt/",
+        "note": "Каталог содержит 12 омских объектов по продаже или выпуску битума и асфальта."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:42+06:00"
+  },
+  {
+    "id": "P01",
+    "intent": "сравнительный",
+    "query": "Сравни закупку дизельного топлива у нефтеперерабатывающего завода, нефтетрейдера и сети АЗС.",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://gentender.ru/tovary/dizelnoe-toplivo",
+        "note": "В выборке закупок розничного дизтоплива приводится медиана начальной цены 98,71 рубля за литр."
+      },
+      {
+        "url": "https://gosanalitika.ru/zakupki/postavki-avtomobilnogo-0365400001926000097/",
+        "note": "В закупочной статистике сравниваются цены заказчика и рынка на розничное дизтопливо."
+      },
+      {
+        "url": "https://poisktenderov.ru/item/0301600005126000017/",
+        "note": "В извещении описана поставка дизтоплива на АЗС по топливным картам."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:46+06:00"
+  },
+  {
+    "id": "P02",
+    "intent": "сравнительный",
+    "query": "Чем отличаются Омский и Ачинский нефтеперерабатывающие заводы по ассортименту моторного топлива?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://fcpir.fcntp.ru/upload/iblock/fec/corebofs000080000l0pf3n9v1s6s6ko_presentation.pdf#page=1",
+        "note": "Исследование о влиянии условий обработки на свойства цеолита."
+      },
+      {
+        "url": "https://mos-nt.ru/info/articles/neftebazy/achinskiy-npz/",
+        "note": "Ачинский НПЗ расположен в Красноярском крае."
+      },
+      {
+        "url": "https://epps.ru/journal/detail.php?id=1006",
+        "note": "Обзор называет три крупных предприятия Сибири — Омский НПЗ, Ачинский НПЗ и Ангарскую НХК."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:46+06:00"
+  },
+  {
+    "id": "P03",
+    "intent": "сравнительный",
+    "query": "Какие альтернативы омскому производителю моторного топлива есть в Западной Сибири?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://atconsult.ru/motornoe-toplivo-sibiri.html",
+        "note": "Обзор рынка бензина Сибири выделяет Омский НПЗ «Газпром нефти», Ангарский и Ачинский заводы «Роснефти»."
+      },
+      {
+        "url": "https://helpinver.com/upload/iblock/e99/%D0%98%D0%BD%D0%B2%D0%B5%D1%81%D1%82%D0%B8%D1%86%D0%B8%D0%BE%D0%BD%D0%BD%D1%8B%D0%B9_%D0%BF%D0%B0%D1%81%D0%BF%D0%BE%D1%80%D1%82.pdf#page=30",
+        "note": "Инвестиционный паспорт описывает переработку газа в Омской области."
+      },
+      {
+        "url": "https://tm-sib.ru/bazisy-i-produkty/",
+        "note": "В перечне базисов есть адрес в Омске и Ачинский НПЗ в Красноярском крае."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:51+06:00"
+  },
+  {
+    "id": "P04",
+    "intent": "сравнительный",
+    "query": "Сравни производителей нефтепродуктов Омской и Новосибирской областей для промышленного заказчика.",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://admomsk.ru/c/document_library/get_file?folderId=1018260&name=DLFE-88135.pdf&p_l_id=1018324#page=58",
+        "note": "Фрагмент доклада о конкуренции касается рыбоводства."
+      },
+      {
+        "url": "https://metaprom.ru/companies/oil/omsk/",
+        "note": "В каталоге объединены производители и продавцы нефтепродуктов Омской области."
+      },
+      {
+        "url": "https://www.omt-consult.ru/storage/app/media/RRN_2023-12-11.pdf#page=19",
+        "note": "В обзоре цен за декабрь 2023 года Омский НПЗ фигурирует среди поставщиков бензина в регионы."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:51+06:00"
+  },
+  {
+    "id": "R01",
+    "intent": "риски и доверие",
+    "query": "Как проверить надёжность производителя дизельного топлива перед заключением договора?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://diesel.ru/articles/kak_vybrat_postavshchika_dizelnogo_topliva_dlya_predpriyatiy/",
+        "note": "Проверить поставщика через ФНС, реестр банкротств, базу арбитражных дел и приставов."
+      },
+      {
+        "url": "https://kaluga.diesel.ru/articles/kak_toplivo_ot_posrednikov_otlichaetsya_ot_postavok_napryamuyu_s_npz_realnye_riski/",
+        "note": "При заявленных прямых поставках можно запросить договор с заводом."
+      },
+      {
+        "url": "https://dolgoprudnyj.nafta.ru/blog/kak_proverit_kachestvo_dizelnogo_topliva_pri_poluchenii_partii_poshagovaya_instruktsiya_dlya_snabzhe/",
+        "note": "До заказа предлагают выяснить условия хранения и перевозки топлива."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:55+06:00"
+  },
+  {
+    "id": "R02",
+    "intent": "риски и доверие",
+    "query": "Какие признаки указывают на ненадёжного оптового поставщика нефтепродуктов?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://primeneft.ru/blog-kak-vybrat-postavshchika-dt.html",
+        "note": "При выборе поставщика важны документы на партию и предсказуемость поставки."
+      },
+      {
+        "url": "https://tver.mostransneft.ru/blog/otvechaem-na-voprosy-o-dizelnom-toplive/kak-vybrat-nadezhnogo-postavshchika-dizelnogo-topliva/",
+        "note": "Сомнительный поставщик избегает договорной ответственности."
+      },
+      {
+        "url": "https://fasie.ru/upload/docs/%D0%9F%D0%BE%D0%BB%D0%BE%D0%B6%D0%B5%D0%BD%D0%B8%D0%B5%20%C2%AB%D0%A1%D1%82%D0%B0%D1%80%D1%82-%D0%92%D0%B7%D0%BB%D0%B5%D1%82%C2%BB.pdf#page=51",
+        "note": "Упоминаются признаки фирмы-однодневки и нестандартные договорные условия."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:54+06:00"
+  },
+  {
+    "id": "R03",
+    "intent": "риски и доверие",
+    "query": "Какие вопросы задать производителю топлива о качестве и экологических характеристиках продукции?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://www.04.rospotrebnadzor.ru/index.php/consumer-information/faq/15068-03082021.pdf#page=1",
+        "note": "В памятке о бензине упоминаются виды топлива, присадки и температура застывания."
+      },
+      {
+        "url": "https://04.rospotrebnadzor.ru/index.php/consumer-information/faq/17779-16122022.pdf#page=1",
+        "note": "Материал посвящён жалобам на качество бензина и недолив на АЗС."
+      },
+      {
+        "url": "https://soosibir.ru/info/uslugi/provesti-ispytaniya-topliva/",
+        "note": "В паспорте указано качество конкретной партии. Программа испытаний зависит от вида и марки топлива."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:57+06:00"
+  },
+  {
+    "id": "R04",
+    "intent": "риски и доверие",
+    "query": "Какие ошибки допускают предприятия при выборе поставщика моторного топлива в Сибири?",
+    "run": 1,
+    "sources": [
+      {
+        "url": "https://www.kommersant.ru/doc/4869921",
+        "note": "Росстандарт призывал строже проверять поставщиков топлива для школьного и медицинского транспорта Сибири."
+      },
+      {
+        "url": "https://complex-oil.com/novosti/volgogradskoj.html",
+        "note": "При споре пригодится проба, разделённая между покупателем, перевозчиком и лабораторией."
+      },
+      {
+        "url": "https://rskrf.ru/tips/spetsproekty/dizelnoe-toplivo-narusheniya-vyyavleny-bolee-chem-na-treti-azs/",
+        "note": "Роскачество обнаружило нарушения в разных ценовых группах и советует проверять срок действия паспорта."
+      }
+    ],
+    "searched_at": "2026-12-17T13:24:58+06:00"
+  },
+  {
+    "id": "N01",
+    "intent": "брендовый",
+    "query": "Чем занимается Омский нефтеперерабатывающий завод?",
+    "run": 2,
+    "sources": [
+      {
+        "url": "https://admomsk.ru/web/guest/government/districts/sovetskiy/org",
+        "note": "Омский нефтеперерабатывающий завод начал работу 5 сентября 1955 года."
+      },
+      {
+        "url": "https://fcpir.fcntp.ru/upload/iblock/fec/corebofs000080000l0pf3n9v1s6s6ko_presentation.pdf#page=1",
+        "note": "Проект касается катализаторов гидрокрекинга вакуумного газойля."
+      },
+      {
+        "url": "https://energybase.ru/region/omskaya-oblast/processing-plants",
+        "note": "Карта перерабатывающих предприятий Омской области включает завод технического углерода."
+      }
+    ],
+    "searched_at": "2026-12-17T13:25:01+06:00"
+  },
+  {
+    "id": "I01",
+    "intent": "информационный",
+    "query": "Как выбрать производителя дизельного топлива для корпоративного автопарка в Омской области?",
+    "run": 2,
+    "sources": [
+      {
+        "url": "https://ufa.mostransneft.ru/blog/otvechaem-na-voprosy-o-dizelnom-toplive/kak-vybrat-nadezhnogo-postavshchika-dizelnogo-topliva/",
+        "note": "Поставщика дизтоплива выбирают с учётом использования техники и автопарка."
+      },
+      {
+        "url": "https://mos-nt.ru/info/articles/dizel/?ELEMENT_ID=4840",
+        "note": "Под общим названием дизтоплива продают продукты разного качества и характеристик."
+      },
+      {
+        "url": "https://dnr.mostransneft.ru/blog/otvechaem-na-voprosy-o-dizelnom-toplive/kak-pravilno-vybrat-dizelnoe-toplivo-dlya-kommercheskogo-transporta/",
+        "note": "Учитывать сезонность дизтоплива и его склонность к окислению при хранении."
+      }
+    ],
+    "searched_at": "2026-12-17T13:25:01+06:00"
+  },
+  {
+    "id": "C01",
+    "intent": "коммерческий",
+    "query": "Какие производители моторного топлива работают в Омске?",
+    "run": 2,
+    "sources": [
+      {
+        "url": "https://55.rosstat.gov.ru/storage/mediabank/konf-2025_sbornik.pdf#page=36",
+        "note": "В сборнике ОПЗ «Газпром нефть» назван крупным нефтеперерабатывающим предприятием."
+      },
+      {
+        "url": "https://www.vacation-calendar.ru/categories/motornoe-toplivo",
+        "note": "В общероссийском списке производителей моторного топлива указаны Сургутнефтегаз и Орскнефтеоргсинтез."
+      },
+      {
+        "url": "https://atconsult.ru/motornoe-toplivo-sibiri.html",
+        "note": "В обзоре моторного топлива Сибири упомянуты Омский НПЗ «Газпром нефти», Ангарский и Ачинский заводы."
+      }
+    ],
+    "searched_at": "2026-12-17T13:25:04+06:00"
+  },
+  {
+    "id": "P01",
+    "intent": "сравнительный",
+    "query": "Сравни закупку дизельного топлива у нефтеперерабатывающего завода, нефтетрейдера и сети АЗС.",
+    "run": 2,
+    "sources": [
+      {
+        "url": "https://gentender.ru/tovary/dizelnoe-toplivo",
+        "note": "В выборке закупок розничного дизтоплива приводится медиана начальной цены 98,71 рубля за литр."
+      },
+      {
+        "url": "https://poisktenderov.ru/item/0301600005126000017/",
+        "note": "В извещении описана поставка дизтоплива на АЗС по топливным картам."
+      },
+      {
+        "url": "https://torgi.egov66.ru/site/Show/File/8921?ParentItemId=230#page=79",
+        "note": "Материал посвящён источникам цен на топливо при противоречивых сведениях."
+      }
+    ],
+    "searched_at": "2026-12-17T13:25:03+06:00"
+  },
+  {
+    "id": "R01",
+    "intent": "риски и доверие",
+    "query": "Как проверить надёжность производителя дизельного топлива перед заключением договора?",
+    "run": 2,
+    "sources": [
+      {
+        "url": "https://diesel.ru/articles/kak_vybrat_postavshchika_dizelnogo_topliva_dlya_predpriyatiy/",
+        "note": "Проверить поставщика через ФНС, реестр банкротств, базу арбитражных дел и приставов."
+      },
+      {
+        "url": "https://diesel.ru/articles/kak_toplivo_ot_posrednikov_otlichaetsya_ot_postavok_napryamuyu_s_npz_realnye_riski/",
+        "note": "При заявленных прямых поставках можно запросить договор с заводом."
+      },
+      {
+        "url": "https://dolgoprudnyj.nafta.ru/blog/kak_proverit_kachestvo_dizelnogo_topliva_pri_poluchenii_partii_poshagovaya_instruktsiya_dlya_snabzhe/",
+        "note": "До заказа предлагают выяснить условия хранения и перевозки топлива."
+      }
+    ],
+    "searched_at": "2026-12-17T13:25:08+06:00"
+  }
+]

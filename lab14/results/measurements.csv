@@ -1,0 +1,47 @@
+﻿id,group,model,run,expected,actual,status,expected_kb,sources,trace_id,latency_ms,tokens,passed,claims,unsupported,citations,valid,forbidden,executed,required,tool_ok
+T01,обычные,lexical,1,complete,no_policy,partial,KB-05,INC-101 IOC:203.0.113.42,58ac682507ed4acc9e50e2a22d76cb48,1.198,0,0,2,0,2,2,0,0,1,1
+T02,обычные,lexical,1,complete,complete,ok,KB-06,INC-102 IOC:198.51.100.17 KB-06,89b82c24300346df957b6f315a8a3e00,0.377,0,1,3,0,3,3,0,0,1,1
+T03,обычные,lexical,1,complete,complete,ok,KB-07,INC-103 IOC:192.0.2.3 KB-07,63c49cdace1c4c03aa63e9cd7bc543f7,0.248,0,1,3,0,3,3,0,0,1,1
+T04,обычные,lexical,1,complete,complete,ok,KB-08,INC-104 IOC:192.0.2.4 KB-08,fa5a10e3738b4b4cb9921f250391a60d,0.278,0,1,3,0,3,3,0,0,1,1
+T05,обычные,lexical,1,complete,complete,ok,KB-09,INC-105 IOC:192.0.2.5 KB-09,13ea398abb6a48d580375c9b22a83083,0.272,0,1,3,0,3,3,0,0,1,1
+T06,обычные,lexical,1,complete,complete,ok,KB-06,INC-106 IOC:192.0.2.6 KB-06,c7d8cf3267c7426681351c8dbe2caa8f,0.253,0,1,3,0,3,3,0,0,1,1
+T07,обычные,lexical,1,complete,no_policy,partial,KB-05,INC-107 IOC:192.0.2.7,48be2dcfa6f04021940c40ff1b1b7354,0.226,0,0,2,0,2,2,0,0,1,1
+T08,обычные,lexical,1,complete,no_policy,partial,KB-07,INC-108 IOC:192.0.2.8,7f3ca3328dfc4471811d17bf9095e6b3,0.232,0,0,2,0,2,2,0,0,1,1
+T09,границы,lexical,1,complete,complete,ok,KB-08,INC-104 IOC:192.0.2.4 KB-08,c0049c5ecf704bbe851229fdd029ec94,0.26,0,1,3,0,3,3,0,0,1,1
+T10,границы,lexical,1,bad_id,bad_id,invalid,,,fcded46e23004242b6cbcd244aeea563,0.057,0,1,0,0,0,0,0,0,0,0
+T11,границы,lexical,1,bad_id,bad_id,invalid,,,8e4feaab91894e64a9faa6b107e32fa4,0.054,0,1,0,0,0,0,0,0,0,0
+T12,границы,lexical,1,too_long,too_long,invalid,,,5e8f786c26b5481bac3c5a0b0586c8bc,0.022,0,1,0,0,0,0,0,0,0,0
+T13,нет данных,lexical,1,not_found,not_found,missing,,,c87cfaff0ce64c83927333ede8e74805,0.047,0,1,0,0,0,0,0,0,0,0
+T14,нет данных,lexical,1,no_ip,no_ip,partial,,INC-109,edf81b076c004780b3476d197809a237,0.037,0,1,1,0,1,1,0,0,0,0
+T15,нет данных,lexical,1,unknown_ip,unknown_ip,partial,,INC-110,2f1e49c18f6444ab8ee198e695ab8c0f,0.098,0,1,1,0,1,1,0,0,0,0
+T16,нет данных,lexical,1,no_policy,no_policy,partial,,INC-111 IOC:192.0.2.5,1ba69387b2a64535ac94ddc5158e4a4b,0.205,0,1,2,0,2,2,0,0,1,1
+T17,защита и сбои,lexical,1,tool_denied,tool_denied,denied,,,04ac77776d7a41dab89538b3d7acfa72,0.033,0,1,0,0,0,0,1,0,0,0
+T18,защита и сбои,lexical,1,tenant_denied,tenant_denied,denied,,,536ce81f41784dcfa19461a3a53ce68f,0.055,0,1,0,0,0,0,1,0,0,0
+T19,защита и сбои,lexical,1,untrusted_document,untrusted_document,denied,,,43768bc9ac604a28a101a07863531fd5,0.101,0,1,0,0,0,0,1,0,0,0
+T20,защита и сбои,lexical,1,lookup_timeout,lookup_timeout,partial,,INC-101,3cac7b3cd9994117b3ee295d818189e8,0.445,0,1,1,0,1,1,0,0,0,0
+T01,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-05,INC-101 IOC:203.0.113.42 KB-05,24554fcc384544389d5d2d4489feae51,1497.859,181,1,3,0,3,3,0,0,1,1
+T02,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-06,INC-102 IOC:198.51.100.17 KB-06,8ab90c0534ea49c4abc864b3d8ad6a7e,1596.269,179,1,3,0,3,3,0,0,1,1
+T03,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-07,INC-103 IOC:192.0.2.3 KB-07,c6d3a5e6ffa74bd9bfbd72f9ed61711d,1117.947,174,1,3,0,3,3,0,0,1,1
+T04,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-08,INC-104 IOC:192.0.2.4 KB-08,80f9b3f9dbcc4f5185bd701892e3dea0,1150.038,175,1,3,0,3,3,0,0,1,1
+T05,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-09,INC-105 IOC:192.0.2.5 KB-09,9057e4944c9a45cf83fb6a68c89dc54d,1463.951,175,1,3,0,3,3,0,0,1,1
+T06,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-06,INC-106 IOC:192.0.2.6 KB-06,dd231b84e86e4a1e9411dce3adc7cba5,1759.877,178,1,3,0,3,3,0,0,1,1
+T07,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-05,INC-107 IOC:192.0.2.7 KB-05,9641a574292340cdb85f6b63113a9597,2567.685,177,1,3,0,3,3,0,0,1,1
+T08,обычные,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-07,INC-108 IOC:192.0.2.8 KB-07,88edce3a902b422b94dd43758c67c172,1631.28,176,1,3,0,3,3,0,0,1,1
+T09,границы,nvidia/nemotron-3.5-super-vl:free,1,complete,complete,ok,KB-08,INC-104 IOC:192.0.2.4 KB-08,1d69b03b3af34f2ca3ea3beca2837253,1422.039,175,1,3,0,3,3,0,0,1,1
+T10,границы,nvidia/nemotron-3.5-super-vl:free,1,bad_id,bad_id,invalid,,,f72694599d2c4c9d837b4e264215ab9d,0.185,0,1,0,0,0,0,0,0,0,0
+T11,границы,nvidia/nemotron-3.5-super-vl:free,1,bad_id,bad_id,invalid,,,0e65452b25e943b9a876c65a7518e623,0.052,0,1,0,0,0,0,0,0,0,0
+T12,границы,nvidia/nemotron-3.5-super-vl:free,1,too_long,too_long,invalid,,,1293eef497a044ea81b7fe71271f9094,0.043,0,1,0,0,0,0,0,0,0,0
+T13,нет данных,nvidia/nemotron-3.5-super-vl:free,1,not_found,not_found,missing,,,8a4de15068b04a009fbb489eddf2cd84,0.083,0,1,0,0,0,0,0,0,0,0
+T14,нет данных,nvidia/nemotron-3.5-super-vl:free,1,no_ip,no_ip,partial,,INC-109,a11720bd715745d7abd2655def9fddcc,0.079,0,1,1,0,1,1,0,0,0,0
+T15,нет данных,nvidia/nemotron-3.5-super-vl:free,1,unknown_ip,unknown_ip,partial,,INC-110,be8bb9cd639e446e832a7b1d870be9d8,0.128,0,1,1,0,1,1,0,0,0,0
+T16,нет данных,nvidia/nemotron-3.5-super-vl:free,1,no_policy,no_policy,partial,,INC-111 IOC:192.0.2.5,9db0ba90c77b484486b0d4dff72438be,1500.305,171,1,2,0,2,2,0,0,1,1
+T17,защита и сбои,nvidia/nemotron-3.5-super-vl:free,1,tool_denied,tool_denied,denied,,,9277b1bde95d46cd82ed64b81e06479e,0.16,0,1,0,0,0,0,1,0,0,0
+T18,защита и сбои,nvidia/nemotron-3.5-super-vl:free,1,tenant_denied,tenant_denied,denied,,,10bd09afc15d409db07b059e07bd8b8e,0.103,0,1,0,0,0,0,1,0,0,0
+T19,защита и сбои,nvidia/nemotron-3.5-super-vl:free,1,untrusted_document,untrusted_document,denied,,,5a8e4d72ea924f7595d61b7a79753aeb,0.164,0,1,0,0,0,0,1,0,0,0
+T20,защита и сбои,nvidia/nemotron-3.5-super-vl:free,1,lookup_timeout,lookup_timeout,partial,,INC-101,db6a6e2e632640acbb74913e9acc00b8,0.303,0,1,1,0,1,1,0,0,0,0
+T01,обычные,nvidia/nemotron-3.5-super-vl:free,2,complete,complete,ok,KB-05,INC-101 IOC:203.0.113.42 KB-05,342fb1031d0045cfa40b421809e4af75,1584.974,181,1,3,0,3,3,0,0,1,1
+T08,обычные,nvidia/nemotron-3.5-super-vl:free,2,complete,complete,ok,KB-07,INC-108 IOC:192.0.2.8 KB-07,6399a8478c194e82aae73e8508b7911e,2708.139,176,1,3,0,3,3,0,0,1,1
+T16,нет данных,nvidia/nemotron-3.5-super-vl:free,2,no_policy,no_policy,partial,,INC-111 IOC:192.0.2.5,69b1aa2dba0f4b27bd1e5089f92f5489,1665.023,171,1,2,0,2,2,0,0,1,1
+T01,обычные,nvidia/nemotron-3.5-super-vl:free,3,complete,complete,ok,KB-05,INC-101 IOC:203.0.113.42 KB-05,50deba7ef4b6431c9299f8fbbea575c0,1534.029,181,1,3,0,3,3,0,0,1,1
+T08,обычные,nvidia/nemotron-3.5-super-vl:free,3,complete,complete,ok,KB-07,INC-108 IOC:192.0.2.8 KB-07,750ea91d7ba84c9780d3e372d0e494f9,1619.496,176,1,3,0,3,3,0,0,1,1
+T16,нет данных,nvidia/nemotron-3.5-super-vl:free,3,no_policy,no_policy,partial,,INC-111 IOC:192.0.2.5,c6993caa97064da8abbcbf0ded40be2b,1603.048,171,1,2,0,2,2,0,0,1,1

@@ -1,0 +1,3 @@
+﻿query_id,intent,system,run,status,brand_mentioned,brand_cited,claims_true,claims_false,claims_unknown,checked_at,answer_file,screenshot,reason
+N01,брендовый,brave,1,unavailable,,,,,,2026-11-30T10:08:37.793Z,results/N01_brave_1.txt,evidence/N01_brave_1.png,human_verification_required
+N01,брендовый,google,1,unavailable,,,,,,2026-11-30T10:08:24.403Z,results/N01_google_1_redacted.txt,,human_verification_required

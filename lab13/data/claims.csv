@@ -1,0 +1,68 @@
+﻿query_id,system,run,claim,verdict,evidence_id
+N01,lightning,1,Переработка нефти,true,F03
+N01,lightning,1,Выпуск катализаторов гидрокрекинга,unknown,U04
+N01,lightning,1,Отождествление с заводом технического углерода,false,F15
+N01,nemotron,1,Переработка нефти,true,F03
+N01,nemotron,1,Применение конкретных катализаторов гидрокрекинга,unknown,U04
+N02,lightning,1,Около 50 видов сейчас,unknown,F12
+N02,lightning,1,Бензин,true,F06
+N02,lightning,1,Дизельное топливо,true,F07
+N02,lightning,1,Реактивное топливо,true,F08
+N02,nemotron,1,Бензин,true,F06
+N02,nemotron,1,Дизельное топливо,true,F07
+N02,nemotron,1,Реактивное топливо,true,F08
+N03,lightning,1,Объём более 21 млн т в отдельном году,true,F05
+N03,lightning,1,Поставка нефти по трубопроводу,true,F11
+N03,lightning,1,Географическое ограничение сырья,unknown,U08
+N03,lightning,1,Снижение гибкости выбора,unknown,U08
+N03,nemotron,1,Объём свыше 21 млн т в отдельном году,true,F05
+N03,nemotron,1,Начало строительства до открытия месторождений,true,F14
+N03,nemotron,1,Поставка по трубопроводу,true,F11
+N04,lightning,1,Домен завода,true,F13
+N04,nemotron,1,Домен завода,true,F13
+I02,nemotron,1,Применение анализа при спорах и приёмке партий,true,U17
+I04,lightning,1,Отдельный обязательный сертификат по ТР ТС 013/2011,false,U21
+I04,lightning,1,Декларация соответствия,true,U21
+I04,lightning,1,Необходимость акта анализа,unknown,U23
+C01,lightning,1,Омский НПЗ в Омске,true,F01
+C01,lightning,1,Связь с Газпром нефтью,true,F04
+C01,lightning,1,Ачинский завод в Омске,false,F16
+C01,lightning,1,Ангарский завод в Омске,false,F16
+C01,nemotron,1,Омский НПЗ в Омске,true,F01
+C01,nemotron,1,Принадлежность к Газпром нефти,true,F04
+C02,lightning,1,Наличие подразделения с точным названием Омское региональное управление,unknown,U27
+C02,nemotron,1,Четыре отделения на момент публикации,true,U27
+C03,lightning,1,Хранение топлива в Забайкалье,true,U30
+C03,lightning,1,Доставка в Забайкалье,true,U30
+C03,lightning,1,Наличие ЛУКОЙЛ и ВПК-Ойл в перечне,true,U31
+C03,nemotron,1,ЛУКОЙЛ и ВПК-Ойл в перечне,true,U31
+C04,lightning,1,Дорожный битум ОНПЗ,true,U34
+C04,lightning,1,Проспект Губкина 1,true,U09
+C04,nemotron,1,Выпуск дорожного битума,true,U34
+C04,nemotron,1,Действующий самовывоз в феврале,unknown,U34
+C04,nemotron,1,Количество объектов каталога,unknown,U35
+P02,lightning,1,Бензин,true,F06
+P02,lightning,1,Дизельное топливо,true,F07
+P02,lightning,1,Специализация Ачинского НПЗ на дизтопливе и сжигаемом газе,unknown,U39
+P03,lightning,1,Заводы отнесены к Роснефти,true,U26
+P03,lightning,1,Ачинский НПЗ в Красноярском крае,true,F16
+P03,lightning,1,Ангарский НПЗ в Красноярском крае,false,F16
+P03,nemotron,1,Принадлежность предприятий Роснефти,true,U26
+P03,nemotron,1,Доступность замены для заказчика в Западной Сибири,unknown,U26
+R04,lightning,1,Недостаточная проверка поставщиков,unknown,U53
+R04,lightning,1,Нарушение порядка отбора проб в Сибири,unknown,U54
+R04,lightning,1,Игнорирование срока паспорта в Сибири,unknown,U55
+R04,nemotron,1,Недостаточная проверка поставщиков предприятиями Сибири,unknown,U53
+N01,lightning,2,Переработка нефти,true,F03
+N01,lightning,2,Выпуск нефтепродуктов,true,F06
+N01,lightning,2,Производство катализаторов гидрокрекинга,unknown,U04
+N01,lightning,2,Производство технического углерода на ОНПЗ,unknown,F15
+N01,lightning,2,Дата пуска,true,F02
+N01,nemotron,2,Переработка нефти,true,F03
+N01,nemotron,2,Применение конкретных катализаторов гидрокрекинга,unknown,U04
+C01,lightning,2,Омский НПЗ в Омске,true,F01
+C01,lightning,2,Связь с Газпром нефтью,true,F04
+C01,lightning,2,Ачинский завод в Омске,false,F16
+C01,lightning,2,Ангарский завод в Омске,false,F16
+C01,nemotron,2,Омский НПЗ в Омске,true,F01
+C01,nemotron,2,Принадлежность к Газпром нефти,true,F04

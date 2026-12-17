@@ -9,3 +9,12 @@ __pycache__/
 node_modules/
 .obsidian/
 transcript.txt
+lab13/replay/
+lab14/replay/
+lab14/results/demo.jsonl
+
+# Исходная страница проверки Google содержит сетевой адрес
+/lab13/evidence/N01_google_1.json
+/lab13/evidence/N01_google_1.png
+/lab13/results/N01_google_1.txt
+/ЛР13-14_Гнилицкий.zip

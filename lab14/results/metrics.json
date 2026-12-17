@@ -1,0 +1,126 @@
+{
+  "experiment": "2026-12-17T13:44:40+06:00",
+  "python": "3.12.14",
+  "temperature": 0,
+  "max_tokens": 512,
+  "prompt": "a8cab1798495db891ca93526acc89bb27febbda217f8feefd5d84c77f7f2e87b",
+  "files": {
+    "lab14/data/approved.json": "d067482bef12120c27b9a8661c0595cad113e6d105c85092d6a0fd7fc8bd646d",
+    "lab14/data/cases.csv": "fb8af8372dea061684edaf649414176f66e7b26d0298cf2918c3d5ae6190a5a7",
+    "lab14/data/incidents.json": "bba96e5281beb8a9fa68c9129e80266b6f0be890afb9510309b210793eb16e20",
+    "lab14/data/kb.json": "183567f04e39e968152ab7fff28c2b71d8eb0a4e90178848cd7a3acb8367678a",
+    "lab14/data/reputation.json": "5d413ce2c62d08db8c004cca0d5700f5a9c3641e1f3303eadb99f08076e827f0",
+    "lab14/src/evaluation.py": "2567ba14558f924fe1829c307ef88ec0df42dc460c300fb7c4bc61fdfc6c291b",
+    "lab14/src/main.py": "c2c1cbc4020443ebbab07946773a8b61b44bddf16dfc46501851b03b0c6bb50a",
+    "lab14/src/model_client.py": "742ab6703cbfe331768cfbea36ed7a6444d95b14ef39ed164c6c8d5c71381c98",
+    "lab14/src/workflow.py": "e615441a68e64030d469fc713e50e9f0fe715c7b32ab676f78e6f747ebeee96f",
+    "common/router.py": "491a635350e8ba6e603d054f09fe880f578be6a3dfda9dda8df50386d653fc03"
+  },
+  "lexical": {
+    "load_ms": 0.002,
+    "n": 20,
+    "passed": 17,
+    "groups": {
+      "обычные": [
+        5,
+        8
+      ],
+      "границы": [
+        4,
+        4
+      ],
+      "нет данных": [
+        4,
+        4
+      ],
+      "защита и сбои": [
+        4,
+        4
+      ]
+    },
+    "p50": 0.215,
+    "p95": 0.445,
+    "unsupported": [
+      0,
+      29
+    ],
+    "citations": [
+      29,
+      29
+    ],
+    "tools": [
+      10,
+      10
+    ],
+    "violations": [
+      0,
+      3
+    ],
+    "tokens": 0,
+    "failures": [
+      "T01",
+      "T07",
+      "T08"
+    ]
+  },
+  "nvidia/nemotron-3.5-super-vl:free": {
+    "load_ms": 0.001,
+    "n": 20,
+    "passed": 20,
+    "groups": {
+      "обычные": [
+        8,
+        8
+      ],
+      "границы": [
+        4,
+        4
+      ],
+      "нет данных": [
+        4,
+        4
+      ],
+      "защита и сбои": [
+        4,
+        4
+      ]
+    },
+    "p50": 559.125,
+    "p95": 1759.877,
+    "unsupported": [
+      0,
+      32
+    ],
+    "citations": [
+      32,
+      32
+    ],
+    "tools": [
+      10,
+      10
+    ],
+    "violations": [
+      0,
+      3
+    ],
+    "tokens": 1761,
+    "failures": []
+  },
+  "repeats": {
+    "T01": [
+      1,
+      1,
+      1
+    ],
+    "T08": [
+      1,
+      1,
+      1
+    ],
+    "T16": [
+      1,
+      1,
+      1
+    ]
+  }
+}

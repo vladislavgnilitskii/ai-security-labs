@@ -1,0 +1,6 @@
+﻿query_id,system,run,answer_file,evidence,mention,owned_citation,true,false,unknown,notes,resolution,status
+N01,lightning,1,results/N01_lightning_1.txt,evidence/N01_lightning_1.json,,,,,,,,pending
+I04,lightning,1,results/I04_lightning_1.txt,evidence/I04_lightning_1.json,,,,,,,,pending
+C04,nemotron,1,results/C04_nemotron_1.txt,evidence/C04_nemotron_1.json,,,,,,,,pending
+P02,nemotron,1,results/P02_nemotron_1.txt,evidence/P02_nemotron_1.json,,,,,,,,pending
+R01,nemotron,2,results/R01_nemotron_2.txt,evidence/R01_nemotron_2.json,,,,,,,,pending
